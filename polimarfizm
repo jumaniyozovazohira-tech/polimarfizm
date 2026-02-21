@@ -1,0 +1,26 @@
+class Transport:
+    def __init__(self, name, shina):
+        self.name = name
+        self.shina = shina
+
+    def tezlik(self):
+        return f"{self.name} tezligi mator va inson omiliga bog'liq"
+
+class Avto(Transport):
+    def __init__(self, name, shina, mator):
+        super().__init__(name, shina)
+        self.mator = mator
+    def tezlik(self):
+        return f"bu avto mator tezligiga qarab tezlashadi {self.mator} ga teng"
+class Velosiped(Transport):
+    def __init__(self, name, shina , inson):
+        super().__init__(name, shina)
+        self.inson = inson
+
+    def tezlik(self):
+        return f"bu transportda tezlik inson omiliga bog'liq {self.inson} tez hayday oladi"
+    
+avto1 = Avto("Nexia" , "2x4" , "1.6 litr")
+print(avto1.tezlik())
+velo = Velosiped("velo 26" , "1x2" , "sportchi")
+print(velo.tezlik())
